@@ -1,5 +1,14 @@
 main:
 
+  - title: "LockSnoop: Eavesdropping Plain-text Keypad Smart Lock Passcode via Electromagnetic Side Channel"
+    authors: <strong>Bowei Zhang</strong>, Zhuoyang Wang, Chenxu Jiang, Gen Li, Ming Li, Linke Guo
+    conference_short: CCS 2026
+    conference: The ACM Conference on Computer and Communications Security
+    pdf: https://doi.org/10.1145/3830454.3832718
+    code: https://github.com/heybowei/LockSnoop_CCS2026
+    image: ./assets/img/locksnoop.png
+    notes:
+
   - title: Exposing and Securing LLMs Against Hypocrisy-Induced Manipulation
     authors: Zhuoyang Wang, Gen Li, <strong>Bowei Zhang</strong>, and Linke Guo
     conference_short: CNS 2026
